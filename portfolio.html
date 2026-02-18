@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bootstrap Lab№13 - Morozova</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <!-- Навигационная панель -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">MyPortfolio</a>
+        <!-- Кнопка для мобильного меню -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Пункты меню -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#home">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">Обо мне</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Услуги</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Контакты</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="container-fluid bg-light py-5" id="home">
+      <div class="container text-center">
+        <h1 class="display-4">Добро пожаловать!</h1>
+        <p class="lead">Это мой сайт портфолио</p>
+      </div>
+    </div>
+    <!-- Секция утилитных классов -->
+    <div class="container my-5" id="about">
+      <h2 class="text-center mb-5" style="color: #c65d0d">Обо мне</h2>
+      <!-- Отступы и выравнивание -->
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <div class="p-3 bg-light rounded">
+            <h4 class="text-center" style="color: #b55710">Моё фото</h4>
+            <img
+              src="https://i.pinimg.com/736x/d9/1f/66/d91f665ad9dcc0da2f888f0ad1f3049f.jpg"
+              alt="photo"
+              style="width: 50%"
+              class="d-block mx-auto"
+            />
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="p-4 text-white rounded" style="background-color: #e9883e">
+            <h4>Обо мне</h4>
+            <ul class="mb-0">
+              <li>Моё ФИО: Морозова Олеся Сергеевна</li>
+              <li>Группа: ИСП-231</li>
+              <li>Я студент и моя специальность "Информационные технологии и программирование"</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <div class="p-4 text-white rounded" style="background-color: #e9883e">
+            <h4>Мои навыки (Развертывающийся список)</h4>
+            <div class="accordion" id="accordionExample"></div>
+            <!-- Элемент 1 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingOne">
+                <button
+                  class="accordion-button"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="true"
+                  aria-controls="collapseOne"
+                >
+                  ⪢ Создание простых сайтов на HTML с использованием CSS и Bootstrap
+                </button>
+              </h2>
+              <div
+                id="collapseOne"
+                class="accordion-collapse collapse show"
+                aria-labelledby="headingOne"
+                data-bs-parent="#accordionExample"
+              >
+                <div class="accordion-body">
+                  Умею создавать простые сайты с нуля, подключать Bootstrap и настраивать готовые компоненты.
+                </div>
+              </div>
+            </div>
+            <!-- Элемент 2 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingTwo">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
+                  ⪢ Использование уже созданных работ для новых
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Анализ прошлых работ для использования уже полученных и изученных навыков в новых работах, что позволяет закрепить
+                  материал
+                </div>
+              </div>
+            </div>
+            <!-- Элемент 3 -->
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="headingThree">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
+                  ⪢ Поиск информации
+                </button>
+              </h2>
+              <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                <div class="accordion-body">
+                  Понимаю как и где искать необходимую информацию, например, для способов форматирования текста.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Секция с галереей изображений -->
+    <div class="container my-5">
+      <h2 class="text-center mb-5" style="color: #9a5802" id="projects">Проекты</h2>
+      <div class="row g-3">
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card border-0">
+            <img src="img/p3.png" class="card-img-top img-fluid rounded" alt="Проект 1" />
+            <div class="card-body">
+              <h5 class="card-title">Сайт портфолио</h5>
+              <p class="card-text text-muted">Простой несложный сайт</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card border-0">
+            <img src="img/p1.png" class="card-img-top img-fluid rounded" alt="Проект 2" />
+            <div class="card-body">
+              <h5 class="card-title">YouTube</h5>
+              <p class="card-text text-muted">Клон известного YouTube</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card border-0">
+            <img src="img/p2.png" class="card-img-top img-fluid rounded" alt="Проект 3" />
+            <div class="card-body">
+              <h5 class="card-title">Сайт для карточек маркетплейса</h5>
+              <p class="card-text text-muted">Сайт для предварительного просмотра карточек</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card border-0">
+            <img src="img/p4.png" class="card-img-top img-fluid rounded" alt="Проект 4" />
+            <div class="card-body">
+              <h5 class="card-title">Сайт компании</h5>
+              <p class="card-text text-muted">Для ознакомления клиентов с компанией</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card border-0">
+            <img src="img/p5.png" class="card-img-top img-fluid rounded" alt="Проект 5" />
+            <div class="card-body">
+              <h5 class="card-title">Пример</h5>
+              <p class="card-text text-muted">Пример простого сайта</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-lg-4">
+          <div class="card border-0">
+            <img src="img/step3_gridDesktopLab12_Morozova.png" class="card-img-top img-fluid rounded" alt="Проект 6" />
+            <div class="card-body">
+              <h5 class="card-title">Сайт с работающей адаптацией</h5>
+              <p class="card-text text-muted">Показ работающей адаптации</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Секция с формой -->
+    <div class="container my-5 rounded" id="contact" style="background-color: #fdf2e2">
+      <div class="row justify-content-center">
+        <div class="col-lg-6">
+          <h2 class="text-center mb-4" style="color: #9a5802">Свяжитесь со мной</h2>
+          <form id="contactForm" class="needs-validation" novalidate>
+            <!-- Имя -->
+            <div class="mb-3">
+              <label for="name" class="form-label" style="color: #ae6507">Имя</label>
+              <input type="text" class="form-control" id="name" placeholder="Введите ваше имя" required />
+              <div class="invalid-feedback">Пожалуйста, введите ваше имя</div>
+            </div>
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="email" class="form-label" style="color: #9a5802">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="name@example.com" required />
+              <div class="invalid-feedback">Пожалуйста, введите корректный email</div>
+            </div>
+            <!-- Сообщение -->
+            <div class="mb-3">
+              <label for="message" class="form-label" style="color: #9a5802">Сообщение</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Ваше сообщение" required></textarea>
+              <div class="invalid-feedback">Пожалуйста, введите сообщение</div>
+            </div>
+            <!-- Checkbox -->
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="agree" required />
+              <label class="form-check-label" for="agree"> Я согласен с политикой конфиденциальности </label>
+              <div class="invalid-feedback">Вы должны согласиться с условиями</div>
+            </div>
+            <!-- Кнопка отправки -->
+            <div class="d-grid">
+              <button type="submit" class="btn text-white btn-lg" style="background-color: #9a5802">Отправить сообщение</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- Футер -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-4">
+            <h5>Обо мне</h5>
+            <p>Я обучаюсь созданию сайтов на HTML с использованием CSS и Bootstrap</p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Быстрые ссылки</h5>
+            <ul class="list-unstyled">
+              <li><a href="#home">Главная</a></li>
+              <li><a href="#projects">Проекты</a></li>
+              <li><a href="#about">Обо мне</a></li>
+              <li><a href="#contact">Контакты</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4 mb-4">
+            <h5>Контакты</h5>
+            <ul class="list-unstyled">
+              <li>Email: dl9morozova@gmail.com</li>
+              <li>Телефон: +7 (969) 289-06-03</li>
+              <li>Адрес: Волжский, ул. Пушкина, д. Колотушкино</li>
+            </ul>
+          </div>
+        </div>
+        <hr style="border-color: rgba(255, 255, 255, 0.1)" />
+        <div class="text-center mt-3">
+          <p class="mb-0">&copy; 2026 Морозова О. С. Все права защищены.</p>
+          <p class="mb-0 text-muted">Создано с помощью Bootstrap 5</p>
+        </div>
+      </div>
+    </footer>
+    <script>
+      // Валидация формы Bootstrap
+      (function () {
+        "use strict";
+        const form = document.getElementById("contactForm");
+        form.addEventListener(
+          "submit",
+          function (event) {
+            if (!form.checkValidity()) {
+              event.preventDefault();
+              event.stopPropagation();
+            } else {
+              event.preventDefault();
+              alert("Форма успешно отправлена!");
+              form.reset();
+              form.classList.remove("was-validated");
+            }
+            form.classList.add("was-validated");
+          },
+          false
+        );
+      })();
+    </script>
+  </body>
+</html>

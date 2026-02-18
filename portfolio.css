@@ -1,0 +1,90 @@
+
+/* Общие стили */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #faebd7;
+}
+/* Кастомные цвета для навбара */
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: #ffc107 !important;
+  transition: color 0.3s ease;
+}
+/* Улучшение Hero-секции */
+#home {
+  background: linear-gradient(135deg, #FFAC6D 0%, #D0942E 100%);
+  color: white;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+#home h1 {
+  color: white;
+  font-weight: bold;
+}
+#home .lead {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: bold;
+}
+#home .btn {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+#home .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Улучшение аккордеона */
+.accordion-button:not(.collapsed) {
+  background-color: #E67A26;
+  color: white;
+}
+.accordion-button:focus {
+  box-shadow: none;
+  border-color: #D0942E;
+}
+
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  #home {
+    min-height: 300px;
+  }
+  #home h1 {
+    font-size: 2rem;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+}
+/* Футер */
+footer {
+  background-color: #212529;
+  color: white;
+  padding: 40px 0;
+  margin-top: 80px;
+}
+footer h5 {
+  color: #ffc107;
+  margin-bottom: 20px;
+}
+footer a {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+footer a:hover {
+  color: #ffc107;
+}
