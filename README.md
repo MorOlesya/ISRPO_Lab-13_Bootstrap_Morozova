@@ -80,6 +80,7 @@ Lab13_Bootstrap_Morozova/
 
 ### Ссылки:
 Bootstrap Documentation https://getbootstrap.com/docs/5.3/
+
 GitHub https://github.com/MorOlesya/ISRPO_Lab-13_Bootstrap_Morozova.git
  
 © 2026 Морозова О. С. Лабораторная работа по веб-разработке.
